@@ -1,0 +1,1 @@
+If you have any questions about our server, leave them in the [issues area](https://github.com/TKDKid1000/tes/issues) or @ mention an admin on discord. We will get to you as soon as possible.
