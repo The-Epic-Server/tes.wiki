@@ -1,3 +1,3 @@
-Website: https://www.theepicserver.tk
+Website: https://theepicserver.tk
 
-Discord: https://www.theepicserver.tk/discord
+Discord: https://theepicserver.tk/discord
